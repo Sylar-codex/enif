@@ -1,5 +1,4 @@
 import { navBar } from "../../constants/navbar";
-import { Icon } from "../icons";
 import Logo from "../util-component/logo";
 
 function NavBar() {

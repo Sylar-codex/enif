@@ -1,5 +1,4 @@
 import PhoneInput from "react-phone-number-input";
-import { Icon } from "./icons";
 import InputField from "./util-component/input-field";
 import { useState } from "react";
 import "react-phone-number-input/style.css";
