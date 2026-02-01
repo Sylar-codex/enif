@@ -12,7 +12,7 @@ function Experiment() {
           Unlock new possibilities across all teams.
         </p>
       </div>
-      <div className="grid gap-10 grid-cols-3 mt-10">
+      <div className="grid gap-10 xl:grid-cols-3 grid-cols-1 mt-10">
         {experiments.map((exp) => (
           <Card key={exp.id} title={exp.title} description={exp.description} />
         ))}

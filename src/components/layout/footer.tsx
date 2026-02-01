@@ -5,7 +5,7 @@ import Logo from "../util-component/logo";
 function Footer() {
   return (
     <div className="bg-gradient-to-r from-[#371B86] to-[#280689] text-white p-5">
-      <div className="flex justify-between">
+      <div className="flex xl:flex-row flex-col items-right justify-between space-y-5">
         <div>
           <Logo />
         </div>
@@ -32,7 +32,7 @@ function Footer() {
           </ul>
         </div>
 
-        <div>
+        <div className="flex flex-col space-y-2 md:space-y-0 md:space-x-3">
           <button className="bg-[#04FFFF] text-[#1B0655] rounded-full flex items-center justify-center py-2 px-5">
             Get Started
           </button>

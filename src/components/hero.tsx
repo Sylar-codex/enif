@@ -5,7 +5,7 @@ function Hero() {
   return (
     <div className="bg-gradient-to-r from-[#371B86] to-[#280689] text-white p-5">
       <Header />
-      <div className="mx-auto w-1/2 p-5">
+      <div className="mx-auto xl:w-1/2 w-full p-5">
         <h3 className="text-center py-2">REQUEST DEMO</h3>
         <h2 className="text-5xl text-center font-semibold py-5">
           We’d love to hear from you
@@ -14,7 +14,7 @@ function Hero() {
           Contact us, and we will promptly respond with real-time solutions
           utilizing:
         </p>
-        <ul className="flex justify-between py-8">
+        <ul className="flex flex-col xl:flex-row xl:justify-between justify-center items-center xl:space-y-3 space-y-3 py-8">
           <li className="flex space-x-2 items-center">
             <Icon.CheckMark />
             <p>Conventional AI</p>

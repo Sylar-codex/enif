@@ -7,7 +7,7 @@ function Credpal() {
       <div className="flex justify-center">
         <Icon.CredpalLogo />
       </div>
-      <div className="mt-8 text-center w-1/2 mx-auto leading-9">
+      <div className="mt-8 text-center xl:w-1/2 w-full p-5 mx-auto leading-9">
         <p>
           To improve their operations, CredPal turned to Enif. By using Enif's
           AI and automation capabilities, CredPal was able to efficiently handle

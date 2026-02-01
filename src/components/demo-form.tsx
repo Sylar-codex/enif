@@ -7,7 +7,7 @@ import Dropdown from "./util-component/dropdown";
 function DemoForm() {
   const [phoneNumber, setPhoneNumber] = useState<string>("");
   return (
-    <div className="space-y-5 mx-auto w-1/2 p-5 mt-6">
+    <div className="space-y-5 mx-auto xl:w-1/2 w-full p-5 mt-6">
       <div className="flex justify-between space-x-3">
         <InputField placeholder="First Name" />
         <InputField placeholder="Last Name" />
